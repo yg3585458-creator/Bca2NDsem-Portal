@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OOP Using Java</title>
+<style>
+body{margin:0;font-family:'Segoe UI';background:linear-gradient(135deg,#0f2027,#2c5364);color:white;}
+header{text-align:center;padding:30px;}
+h1{font-size:28px;font-weight:800;}
+.container{width:90%;max-width:900px;margin:auto;}
+.card{background:rgba(255,255,255,0.1);padding:20px;margin:15px 0;border-radius:15px;cursor:pointer;}
+.content{display:none;font-size:14px;}
+button{margin:20px 0;padding:10px 20px;border:none;border-radius:20px;background:#00ffcc;font-weight:bold;}
+footer{text-align:center;padding:20px;font-size:12px;opacity:.7;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>☕ Java OOP Mode</h1>
+<p>SEC-II | Classes • Inheritance • Exceptions</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="toggle(this)">
+<h2>📌 Unit I — OOP Basics</h2>
+<div class="content">
+OOP Concepts, Java Features, JVM, JDK, IDE.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🧩 Unit II — Operators & Control</h2>
+<div class="content">
+Loops, Branching, Arrays, Strings.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🧱 Unit III — Classes & Objects</h2>
+<div class="content">
+Constructors, Inheritance, Polymorphism, Interfaces.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>📦 Unit IV — Packages & Exceptions</h2>
+<div class="content">
+Exception Handling, try-catch-finally, Custom Exceptions.
+</div>
+</div>
+
+<button onclick="location.href='syllabus.html'">⬅ Back</button>
+
+</div>
+
+<footer>Developed by <strong>Yash Varshney</strong> 🚀</footer>
+
+<script>
+function toggle(x){
+let c=x.querySelector(".content");
+c.style.display=c.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>

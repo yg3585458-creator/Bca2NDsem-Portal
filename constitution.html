@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Indian Constitution</title>
+<style>
+body{margin:0;font-family:'Segoe UI';background:linear-gradient(135deg,#ff9933,#ffffff,#138808);color:black;}
+header{text-align:center;padding:30px;}
+h1{font-size:28px;font-weight:800;}
+.container{width:90%;max-width:900px;margin:auto;}
+.card{background:rgba(0,0,0,0.1);padding:20px;margin:15px 0;border-radius:15px;cursor:pointer;}
+.content{display:none;font-size:14px;}
+button{margin:20px 0;padding:10px 20px;border:none;border-radius:20px;background:black;color:white;font-weight:bold;}
+footer{text-align:center;padding:20px;font-size:12px;opacity:.7;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🇮🇳 Constitution Zone</h1>
+<p>Rights • Government • Democracy</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="toggle(this)">
+<h2>📜 Unit I — Constitution Basics</h2>
+<div class="content">
+Preamble, Fundamental Rights, Duties, DPSP.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🏛 Unit II — Union Government</h2>
+<div class="content">
+President, PM, Parliament.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🏢 Unit III — State Government</h2>
+<div class="content">
+Governor, CM, State Secretariat.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🗳 Unit IV & V — Local & Election</h2>
+<div class="content">
+District Administration, Election Commission.
+</div>
+</div>
+
+<button onclick="location.href='syllabus.html'">⬅ Back</button>
+
+</div>
+
+<footer>Developed by <strong>Yash Varshney</strong> 🚀</footer>
+
+<script>
+function toggle(x){
+let c=x.querySelector(".content");
+c.style.display=c.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Technologies</title>
+<style>
+body{margin:0;font-family:'Segoe UI';background:linear-gradient(135deg,#ff512f,#dd2476);color:white;}
+header{text-align:center;padding:30px;}
+h1{font-size:28px;font-weight:800;}
+.container{width:90%;max-width:900px;margin:auto;}
+.card{background:rgba(255,255,255,0.1);padding:20px;margin:15px 0;border-radius:15px;cursor:pointer;}
+.content{display:none;font-size:14px;}
+button{margin:20px 0;padding:10px 20px;border:none;border-radius:20px;background:#ffffff;color:black;font-weight:bold;}
+footer{text-align:center;padding:20px;font-size:12px;opacity:.7;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌐 Web Dev Arena</h1>
+<p>HTML • CSS • JS • AJAX • JSON</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="toggle(this)">
+<h2>🧱 Unit I — HTML & CSS</h2>
+<div class="content">
+Tags, Forms, Tables, CSS Selectors, Bootstrap.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>⚡ Unit II — JavaScript</h2>
+<div class="content">
+DOM, Events, Validation, Advanced JS, BOM.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🔄 AJAX, XML & JSON</h2>
+<div class="content">
+XML Schema, JSON Parsing, AJAX-based apps.
+</div>
+</div>
+
+<button onclick="location.href='syllabus.html'">⬅ Back</button>
+
+</div>
+
+<footer>Developed by <strong>Yash Varshney</strong> 🚀</footer>
+
+<script>
+function toggle(x){
+let c=x.querySelector(".content");
+c.style.display=c.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>

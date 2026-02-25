@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BCA 2ND SEM – Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+padding:40px 20px;
+overflow-x:hidden;
+}
+
+/* Title */
+
+h1{
+text-align:center;
+font-size:42px;
+margin-bottom:10px;
+background:linear-gradient(90deg,#00f5a0,#00d9f5,#00f5a0);
+background-size:200% auto;
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+animation:glow 3s linear infinite;
+}
+
+.subtitle{
+text-align:center;
+margin-bottom:40px;
+font-size:18px;
+opacity:0.85;
+}
+
+/* Grid */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+/* Card */
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:20px;
+text-align:center;
+text-decoration:none;
+color:white;
+transition:0.4s;
+box-shadow:0 0 20px rgba(0,255,255,0.15);
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.04);
+box-shadow:0 0 35px #00f5a0;
+}
+
+.card h2{
+font-size:20px;
+margin-bottom:12px;
+}
+
+.card p{
+font-size:14px;
+opacity:0.75;
+}
+
+/* Back button */
+
+.back{
+display:block;
+text-align:center;
+margin-top:50px;
+color:#00f5a0;
+font-weight:bold;
+text-decoration:none;
+transition:0.3s;
+}
+
+.back:hover{
+color:white;
+}
+
+/* Developer Tag */
+
+.developer{
+position:fixed;
+bottom:15px;
+right:20px;
+font-size:13px;
+opacity:0.6;
+pointer-events:none;
+}
+
+/* Animations */
+
+@keyframes glow{
+0%{background-position:0% center;}
+100%{background-position:200% center;}
+}
+
+/* Mobile Fix */
+
+@media(max-width:768px){
+
+h1{
+font-size:28px;
+}
+
+.subtitle{
+font-size:15px;
+}
+
+.card{
+padding:20px;
+}
+
+body{
+padding:25px 15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>BCA Syllabus ⚡</h1>
+<p class="subtitle">2ND Semester – Pick Your Grind 🚀</p>
+
+<div class="container">
+
+<a href="math.html" class="card">
+<h2>📐 Mathematical Foundation</h2>
+<p>Logic • Algebra • Numerical • Optimization</p>
+</a>
+
+<a href="ds.html" class="card">
+<h2>📊 Data Structures</h2>
+<p>Arrays • Linked List • Stack • Queue • Trees</p>
+</a>
+
+<a href="os.html" class="card">
+<h2>💻 Operating Systems</h2>
+<p>Process • Deadlock • Memory • Scheduling</p>
+</a>
+
+<a href="java.html" class="card">
+<h2>☕ OOP Using Java</h2>
+<p>Classes • Inheritance • Exception • Packages</p>
+</a>
+
+<a href="web.html" class="card">
+<h2>🌐 Web Technologies</h2>
+<p>HTML • CSS • JS • AJAX • JSON</p>
+</a>
+
+<a href="constitution.html" class="card">
+<h2>📜 Indian Constitution</h2>
+<p>Rights • Government • Election • Duties</p>
+</a>
+
+</div>
+
+<a href="index.html" class="back">⬅ Back to Home</a>
+
+<div class="developer">
+Developed by Yash Varshney
+</div>
+
+</body>
+</html>

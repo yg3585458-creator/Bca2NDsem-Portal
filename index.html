@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCA 2nd Sem Portal</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#141e30,#243b55);
+color:white;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow-x:hidden;
+}
+
+h1{
+font-size:40px;
+font-weight:800;
+margin-bottom:10px;
+animation:fadeIn 1.2s ease-in-out;
+}
+
+.subtitle{
+opacity:0.8;
+margin-bottom:40px;
+font-size:16px;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+width:90%;
+max-width:900px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:30px;
+width:250px;
+border-radius:20px;
+backdrop-filter:blur(12px);
+cursor:pointer;
+transition:0.3s;
+text-decoration:none;
+color:white;
+}
+
+.card:hover{
+transform:translateY(-8px);
+background:rgba(255,255,255,0.18);
+}
+
+.card h2{
+font-size:20px;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:14px;
+opacity:0.8;
+}
+
+footer{
+position:absolute;
+bottom:15px;
+font-size:12px;
+opacity:0.6;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(-20px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:26px;
+}
+
+.card{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🚀 BCA 2nd Sem Portal</h1>
+<p class="subtitle">Section C • Academic Access Hub • Let’s Grind Smart 😎</p>
+
+<div class="container">
+
+<a href="syllabus.html" class="card">
+<h2>📘 Syllabus</h2>
+<p>All Subjects • Detailed Units • Section Wise Topics</p>
+</a>
+
+<a href="timetable.html" class="card">
+<h2>📅 Timetable</h2>
+<p>Section C Weekly Schedule • Labs • Theory</p>
+</a>
+
+<a href="about.html" class="card">
+<h2>ℹ About Portal</h2>
+<p>Project Info • Academic Purpose • Details</p>
+</a>
+
+</div>
+
+<footer>
+Developed by <strong>Yash Varshney</strong> 🚀
+</footer>
+
+</body>
+</html>

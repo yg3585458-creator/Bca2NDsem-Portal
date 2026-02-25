@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Operating Systems</title>
+<style>
+body{margin:0;font-family:'Segoe UI';background:linear-gradient(135deg,#1f1c2c,#928dab);color:white;}
+header{text-align:center;padding:30px;}
+h1{font-size:28px;font-weight:800;}
+.container{width:90%;max-width:900px;margin:auto;}
+.card{background:rgba(255,255,255,0.1);padding:20px;margin:15px 0;border-radius:15px;cursor:pointer;transition:.3s;}
+.card:hover{transform:scale(1.02);}
+.content{display:none;font-size:14px;}
+button{margin:20px 0;padding:10px 20px;border:none;border-radius:20px;background:#ffcc00;font-weight:bold;}
+footer{text-align:center;padding:20px;font-size:12px;opacity:.7;}
+@media(max-width:768px){h1{font-size:22px;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💻 OS Control Center</h1>
+<p>CC-V | Processes • Memory • Deadlocks</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="toggle(this)">
+<h2>⚙ Unit I — OS Overview</h2>
+<div class="content">
+Types of OS, Structure, System Calls, Multiprogramming, Distributed Systems.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🔄 Unit II — Process Management</h2>
+<div class="content">
+Process States, Scheduling Algorithms (FCFS, SJF, RR), Threads.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🔐 Unit III — Synchronization</h2>
+<div class="content">
+Critical Section, Semaphores, Deadlocks, Banker’s Algorithm.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🧠 Unit IV — Memory & I/O</h2>
+<div class="content">
+Paging, Segmentation, Page Replacement, Disk Scheduling.
+</div>
+</div>
+
+<button onclick="location.href='syllabus.html'">⬅ Back</button>
+
+</div>
+
+<footer>Developed by <strong>Yash Varshney</strong> 🚀</footer>
+
+<script>
+function toggle(x){
+let c=x.querySelector(".content");
+c.style.display=c.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>

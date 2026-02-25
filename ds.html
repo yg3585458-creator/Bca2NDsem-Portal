@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Data Structures</title>
+<style>
+body{margin:0;font-family:'Segoe UI',sans-serif;background:linear-gradient(135deg,#141e30,#243b55);color:white;}
+header{text-align:center;padding:30px 15px;}
+h1{font-size:30px;font-weight:800;}
+.container{width:90%;max-width:900px;margin:auto;}
+.card{background:rgba(255,255,255,0.08);padding:20px;margin:15px 0;border-radius:15px;cursor:pointer;transition:.3s;}
+.card:hover{background:rgba(255,255,255,0.15);transform:scale(1.02);}
+.content{display:none;font-size:14px;line-height:1.6;}
+button{margin:20px 0;padding:10px 20px;border:none;border-radius:20px;background:#00ffcc;font-weight:bold;cursor:pointer;}
+footer{text-align:center;padding:20px;font-size:12px;opacity:.7;}
+@media(max-width:768px){h1{font-size:22px;}.content{font-size:13px;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚡ Data Structures Grind Mode</h1>
+<p>CC-IV | Arrays → Trees → Graphs</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="toggle(this)">
+<h2>📦 Unit I — Arrays & Basics</h2>
+<div class="content">
+Definition, Types, Time-Space Complexity, Searching (Linear/Binary), Sorting (Bubble, Selection, Insertion), Matrices.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🔗 Unit II — Linked Lists</h2>
+<div class="content">
+Singly, Doubly, Circular Lists. Hashing, Collision Resolution, Applications.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>📚 Unit III — Stacks & Queues</h2>
+<div class="content">
+Stack Operations, Polish Notation, Recursion, Queue Types, Towers of Hanoi.
+</div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+<h2>🌳 Unit IV — Trees & Graphs</h2>
+<div class="content">
+Binary Trees, BST, AVL Trees, Graph Representation & Traversal.
+</div>
+</div>
+
+<button onclick="location.href='syllabus.html'">⬅ Back</button>
+
+</div>
+
+<footer>Developed by <strong>Yash Varshney</strong> 🚀</footer>
+
+<script>
+function toggle(x){
+let c=x.querySelector(".content");
+c.style.display=c.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>
